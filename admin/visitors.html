@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#083D31">
+<title>Visitors • YNS Kitchen</title>
+<script src="js/gate.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Noto+Sans+Myanmar:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<style>
+:root{--g:#0D5C49;--g2:#12834A;--gs:#E3F1EB;--am:#F0A033;--dg:#D64545;--ok:#1E8E5A;--bl:#3B7DDD;--ink:#18231F;--sub:#62706A;--ln:#E2E8E3;--sh:0 1px 2px rgba(24,35,31,.05),0 8px 24px -12px rgba(24,35,31,.18)}
+body{font-family:"Noto Sans Myanmar",system-ui,sans-serif;color:var(--ink);background:#F3F6F3}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 130px}
+.hero{background:linear-gradient(120deg,#0E6B3A,#0B5A33 60%,#12834A);color:#fff;border-radius:0 0 28px 28px;padding:calc(14px + env(safe-area-inset-top)) 18px 20px;margin:0 -16px 14px}
+.hr{display:flex;align-items:center;gap:12px}.ht{flex:1}.ht h1{margin:0;font:800 20px "Bricolage Grotesque","Noto Sans Myanmar",sans-serif}
+.circ{width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:16px;display:grid;place-items:center;flex:none}
+.nav2{display:flex;align-items:center;justify-content:space-between;margin-top:14px;background:rgba(255,255,255,.14);border-radius:18px;padding:4px}
+.nav2 button{width:44px;height:44px;border:0;border-radius:14px;background:transparent;color:#fff;font-size:15px}.nav2 button:disabled{opacity:.3}
+.nav2 div{text-align:center;font-weight:800;font-size:15px}.nav2 small{display:block;font-weight:600;opacity:.8;font-size:11.5px}
+.big{margin-top:14px;display:flex;align-items:flex-end;gap:10px}.big b{font:800 54px/1 "Bricolage Grotesque",sans-serif}.big span{font-size:15px;font-weight:700;opacity:.9;padding-bottom:6px}
+.pill{margin-left:auto;background:rgba(255,255,255,.2);border-radius:99px;padding:6px 12px;font-size:12.5px;font-weight:800;white-space:nowrap}
+.sub{margin-top:6px;font-size:13px;opacity:.88}
+.dv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.dv div{background:rgba(255,255,255,.14);border-radius:16px;padding:10px 6px;text-align:center}.dv i{display:block;font-size:16px;margin-bottom:3px}.dv b{display:block;font:800 19px "Bricolage Grotesque",sans-serif}.dv small{font-size:11px;opacity:.85}
+.chips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px}.chips::-webkit-scrollbar{display:none}
+.oc{flex:none;min-height:42px;padding:0 15px;border-radius:99px;border:1.5px solid var(--ln);background:#fff;color:var(--ink);font:800 13px "Noto Sans Myanmar";display:flex;align-items:center;gap:6px}.oc.on{background:var(--g);border-color:var(--g);color:#fff}
+.oc input{border:0;background:transparent;font:inherit;color:inherit;width:112px;padding:0;outline:0}
+.sh{display:flex;align-items:center;gap:8px;margin:20px 0 10px}.sh h2{margin:0;font-size:16px;font-weight:800;flex:1}.sh small{color:var(--sub);font-weight:700;font-size:12px}
+.card{background:#fff;border-radius:22px;box-shadow:var(--sh);padding:16px}
+.bars14{display:flex;align-items:flex-end;gap:5px;height:96px}.bars14 button{flex:1;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;padding:0;gap:4px;min-width:0}
+.bars14 i{display:block;width:100%;border-radius:7px 7px 3px 3px;background:#CFE3D9;min-height:4px}.bars14 button.on i{background:linear-gradient(180deg,var(--g2),var(--g))}.bars14 span{font-size:10.5px;color:var(--sub);font-weight:700}.bars14 button.on span{color:var(--g);font-weight:800}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fc{background:#fff;border-radius:20px;box-shadow:var(--sh);padding:13px 14px}
+.fc .t{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--sub)}.fc .t i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.fc b{display:block;font:800 28px "Bricolage Grotesque",sans-serif;margin-top:6px}.fc em{font-style:normal;font-size:12px;font-weight:800}
+.up{color:var(--ok)}.dn{color:var(--dg)}.fl{color:var(--sub)}
+.kg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.kc{border-radius:20px;padding:14px;color:#fff;box-shadow:var(--sh)}.kc span{display:block;font-size:12px;font-weight:700;opacity:.92}.kc b{display:block;font:800 24px "Bricolage Grotesque",sans-serif;margin-top:3px}
+.rc{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln)}.rc:last-child{border:0}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:16px;flex:none}
+.rc b{display:block;font-size:13.5px}.rc small{color:var(--sub);font-size:11.5px;display:block;line-height:1.5}
+.rt{margin-left:auto;text-align:right;flex:none}.rt small{white-space:nowrap}
+.hits{display:inline-block;margin-top:3px;font-size:11px;font-weight:800;border-radius:99px;padding:3px 10px;background:var(--gs);color:var(--g)}
+.row{margin-bottom:13px}.row:last-child{margin-bottom:0}.rh{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:5px}.rh em{font-style:normal;color:var(--sub)}
+.bar{height:9px;border-radius:9px;background:#EEF2EF;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--g),var(--g2))}
+.empty{text-align:center;color:var(--sub);padding:18px;font-size:13px}
+.more{width:100%;min-height:46px;margin-top:6px;border:1.5px dashed #9bb8aa;background:#fff;border-radius:14px;font:800 13px "Noto Sans Myanmar";color:var(--g)}
+.two{display:grid;grid-template-columns:1fr;gap:0}
+.ex{border:0;background:var(--gs);color:var(--g);font:800 12px "Noto Sans Myanmar";border-radius:99px;padding:8px 13px}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-icon">🍗</div><div><b>YNS Kitchen</b><small>Admin Panel</small></div></div>
+    <div class="nav-title">MAIN MENU</div>
+    <nav class="nav" id="sidebarNav"></nav>
+  </aside>
+  <main class="main"><div class="wrap">
+    <header class="hero">
+      <div class="hr">
+        <button class="circ mbtn" onclick="toggleSidebar()" aria-label="Menu" type="button"><i class="fa-solid fa-bars"></i></button>
+        <div class="ht"><h1>ဝင်ရောက်သူများ</h1></div>
+        <button class="circ" onclick="load()" aria-label="Refresh" type="button"><i class="fa-solid fa-rotate-right"></i></button>
+      </div>
+      <div class="nav2">
+        <button type="button" id="prv" onclick="step(-1)" aria-label="ယခင်ရက်"><i class="fa-solid fa-chevron-left"></i></button>
+        <div><span id="dLbl">—</span><small id="dSub"></small></div>
+        <button type="button" id="nxt" onclick="step(1)" aria-label="နောက်ရက်"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+      <div class="big"><b id="vT">—</b><span>ယောက် ဝင်ရောက်သည်</span><div class="pill" id="vP"></div></div>
+      <div class="sub" id="vS"></div>
+      <div class="dv" id="dv"></div>
+    </header>
+
+    <div class="chips">
+      <button class="oc" id="c-today" type="button" onclick="setDay(today())">ယနေ့</button>
+      <button class="oc" id="c-yest" type="button" onclick="setDay(addD(today(),-1))">မနေ့က</button>
+      <label class="oc" id="c-pick"><i class="fa-regular fa-calendar"></i><input type="date" id="dpick" onchange="if(this.value)setDay(this.value)" aria-label="ရက်ရွေး"></label>
+    </div>
+
+    <div class="sh"><h2>လွန်ခဲ့သော ၁၄ ရက်</h2><small>ရက်ကိုနှိပ်၍ ကြည့်ပါ</small></div>
+    <div class="card"><div class="bars14" id="b14"></div></div>
+
+    <div class="sh"><h2>ဝယ်ယူမှု လမ်းကြောင်း</h2><small id="fSub"></small></div>
+    <div class="fg" id="fg"></div>
+    <div class="kg"><div class="kc" style="background:linear-gradient(120deg,#0E6B3A,#12834A)"><span><i class="fa-solid fa-coins"></i> ရောင်းရငွေ (Ks)</span><b id="kR">—</b></div><div class="kc" style="background:linear-gradient(120deg,#E8892B,#F0A033)"><span><i class="fa-solid fa-bag-shopping"></i> အော်ဒါအရေအတွက်</span><b id="kB">—</b></div></div>
+
+    <div class="sh"><h2>ဝင်ရောက်သူ စာရင်း</h2><span id="listN" class="pill" style="background:var(--gs);color:var(--g)"></span></div>
+    <div class="card"><div id="rec"></div></div>
+    <button class="more" id="moreBtn" type="button" style="display:none" onclick="showMore()"></button>
+
+    <div class="sh"><h2>စက်ပစ္စည်း</h2></div>
+    <div class="card" id="dev"></div>
+    <div class="sh"><h2>လာရောက်ရာ နေရာ</h2></div>
+    <div class="card" id="src"></div>
+    <div class="sh"><h2>Browser</h2></div>
+    <div class="card" id="brw"></div>
+    <div class="sh"><h2>ကြည့်သော စာမျက်နှာ</h2></div>
+    <div class="card" id="pgs"></div>
+  </div></main>
+</div>
+<script src="js/main.js"></script>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>(+n||0).toLocaleString("en-US"),esc=t=>String(t==null?"":t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const PAGE={home:"ပင်မစာမျက်နှာ",item:"ပစ္စည်းအသေးစိတ်",cart:"ခြင်းတောင်း",menu:"မီနူး",checkout:"Checkout",order:"မှာယူပြီး",profile:"ပရိုဖိုင်",promos:"ပရိုမိုး",live:"Live"};
+const DI={Mobile:"fa-mobile-screen",Desktop:"fa-desktop",Tablet:"fa-tablet-screen-button"},COL=["#0D5C49","#F0A033","#3B7DDD","#8A5CD6","#D64545","#2BA7A0"];
+const MY=["ဇန်","ဖေ","မတ်","ဧ","မေ","ဇွန်","ဇူ","ဩ","စက်","အောက်","နို","ဒီ"];
+const today=()=>new Date(Date.now()+390*60000).toISOString().slice(0,10);
+const addD=(d,n)=>new Date(Date.parse(d+"T00:00:00Z")+n*86400000).toISOString().slice(0,10);
+const lbl=d=>{const x=new Date(d+"T00:00:00Z");return x.getUTCDate()+" "+MY[x.getUTCMonth()]};
+let DAY=today(),SHOWN=30,VIS=[];
+async function j(u){const r=await apiFetch(u);return r&&r.json?await r.json():r}
+function pct(a,b){if(!b)return a?100:0;return Math.round((a-b)/b*100)}
+function tr(p,txt){return `<em class="${p>0?"up":p<0?"dn":"fl"}">${p>0?"▲":p<0?"▼":"–"} ${Math.abs(p)}% ${txt||""}</em>`}
+function ago(s){if(!(Number(s)>0))return"";const m=Math.floor((Date.now()/1000-s)/60);if(m<1)return"ယခုလေးတင်";if(m<60)return m+" မိနစ်က";if(m<1440)return Math.floor(m/60)+" နာရီက";return new Date((s+23400)*1000).toISOString().slice(11,16)}
+function clock(s){return Number(s)>0?new Date((s+23400)*1000).toISOString().slice(11,16):""}
+function bars(el,list,fk){const m=Math.max(...list.map(x=>x.c),1);el.innerHTML=list.length?list.map(x=>`<div class="row"><div class="rh"><span>${esc(fk?fk(x.k):x.k||"—")}</span><em>${fmt(x.c)}</em></div><div class="bar"><i style="width:${Math.max(5,x.c/m*100)}%"></i></div></div>`).join(""):'<div class="empty">ဒေတာ မရှိသေးပါ</div>'}
+function setDay(d){DAY=d>today()?today():d;SHOWN=30;load()}
+function step(n){setDay(addD(DAY,n))}
+function head(){
+  const t=today(),y=addD(t,-1);
+  $("dLbl").textContent=DAY===t?"ယနေ့":DAY===y?"မနေ့က":lbl(DAY);
+  $("dSub").textContent=lbl(DAY)+" "+DAY.slice(0,4);
+  $("nxt").disabled=DAY>=t;
+  $("c-today").classList.toggle("on",DAY===t);$("c-yest").classList.toggle("on",DAY===y);$("c-pick").classList.toggle("on",DAY!==t&&DAY!==y);
+  $("dpick").value=DAY;$("dpick").max=t;
+}
+function renderList(){
+  const L=VIS.slice(0,SHOWN);
+  $("listN").textContent=VIS.length+" ယောက်";
+  $("rec").innerHTML=L.length?L.map((x,i)=>{
+    const dt=x.dtype||"Other",dev=[x.os||x.device,x.browser].filter(Boolean).join(" · ")||"မသိရ";
+    return `<div class="rc"><div class="av" style="background:${COL[i%6]}"><i class="fa-solid ${DI[dt]||"fa-globe"}"></i></div><div><b>${esc(dt)} · ${esc(dev)}</b><small><i class="fa-solid fa-location-dot"></i> ${esc(x.city||"မသိရ")} · ${esc(x.source||"Direct")}</small><small>${esc(PAGE[x.page]||x.page||"ပင်မစာမျက်နှာ")}</small></div><div class="rt"><small>${clock(x.at)}</small><span class="hits">${fmt(x.hits||1)} ကြိမ်</span></div></div>`}).join(""):'<div class="empty">ဤရက်တွင် ဝင်ရောက်သူ မရှိပါ</div>';
+  const mb=$("moreBtn");mb.style.display=VIS.length>SHOWN?"block":"none";mb.textContent=`နောက်ထပ် ပြမည် (${SHOWN}/${VIS.length})`;
+}
+function showMore(){SHOWN+=30;renderList()}
+async function load(){
+  head();
+  const [v,f,a]=await Promise.all([j("/api/admin/visitors?day="+DAY),j("/api/admin/analytics/funnel?day="+DAY).catch(()=>null),j("/api/admin/analytics?days=30").catch(()=>null)]);
+  try{
+    if(v&&v.ok){
+      $("vT").textContent=fmt(v.unique);
+      $("vP").textContent=(v.prevUnique||v.unique?`${pct(v.unique,v.prevUnique)>=0?"+":""}${pct(v.unique,v.prevUnique)}% ယခင်ရက်ထက်`:"");
+      $("vS").textContent=`စာမျက်နှာ ကြည့်မှု ${fmt(v.views)} ကြိမ်`;
+      const dm={};(v.devices||[]).forEach(x=>dm[x.k]=(dm[x.k]||0)+x.c);const dt=Object.values(dm).reduce((x,y)=>x+y,0)||1;
+      $("dv").innerHTML=["Mobile","Desktop","Tablet"].map(k=>`<div><i class="fa-solid ${DI[k]}"></i><b>${fmt(dm[k]||0)}</b><small>${k} · ${Math.round((dm[k]||0)/dt*100)}%</small></div>`).join("");
+      bars($("dev"),(v.devices||[]).map(x=>({k:x.k,c:x.c})));bars($("src"),v.sources||[]);bars($("brw"),v.browsers||[]);bars($("pgs"),v.pages||[],k=>PAGE[k]||k);
+      VIS=v.visits||[];renderList();
+      const map={};(v.series||[]).forEach(r=>map[r.day]=r.u);const days=[];for(let i=13;i>=0;i--)days.push(addD(today(),-i));
+      const mx=Math.max(...days.map(d=>map[d]||0),1);
+      $("b14").innerHTML=days.map(d=>`<button type="button" class="${d===DAY?"on":""}" onclick="setDay('${d}')" aria-label="${d}"><i style="height:${Math.max(4,(map[d]||0)/mx*100)}%"></i><span>${d.slice(8)}</span></button>`).join("");
+    }
+  }catch(e){console.error(e)}
+  try{
+    if(f&&f.ok){
+      $("fSub").textContent="ခွင့်ပြုထားသူများ၏ ခြေရာ";
+      const cards=[["visits","ဝင်ရောက်သူ","fa-users","#0D5C49","#E3F1EB"],["item","ပစ္စည်းကြည့်သူ","fa-eye","#3B7DDD","#E5EEFB"],["cart","ခြင်းတောင်းထည့်သူ","fa-cart-shopping","#E8892B","#FFF1DA"],["order","မှာယူသူ","fa-bag-shopping","#1E8E5A","#E3F1EB"]];
+      $("fg").innerHTML=cards.map(([k,l,i,c,bg])=>`<div class="fc"><div class="t"><i class="fa-solid ${i}" style="background:${bg};color:${c}"></i>${l}</div><b>${fmt(f.funnel[k])}</b>${tr(pct(f.funnel[k],f.prev[k]),"ယခင်ရက်ထက်")}</div>`).join("");
+    }
+  }catch(e){console.error(e)}
+  try{
+    const r=a&&a.daily&&a.daily.find(x=>x.day===DAY);
+    $("kR").textContent=a&&a.daily?fmt(r?r.revenue:0):"—";$("kB").textContent=a&&a.daily?fmt(r?r.orders:0)+" ခု":"—";
+  }catch(e){console.error(e)}
+}
+window.addEventListener("load",()=>{if(typeof renderAdminLayout==="function")renderAdminLayout("visitors");load();setInterval(()=>{if(!document.hidden&&DAY===today())load()},60000)});
+</script>
+</body></html>

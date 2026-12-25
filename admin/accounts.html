@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#083D31">
+<title>Login အကောင့်များ • YNS Kitchen</title>
+<script src="js/gate.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Noto+Sans+Myanmar:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<style>
+:root{--g:#0D5C49;--g2:#12834A;--gs:#E3F1EB;--am:#F0A033;--dg:#D64545;--ok:#1E8E5A;--bl:#3B7DDD;--ink:#18231F;--sub:#62706A;--ln:#E2E8E3;--sh:0 1px 2px rgba(24,35,31,.05),0 8px 24px -12px rgba(24,35,31,.18)}
+body{font-family:"Noto Sans Myanmar",system-ui,sans-serif;color:var(--ink);background:#F3F6F3}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 130px}
+.hero{background:linear-gradient(120deg,#0E6B3A,#0B5A33 60%,#12834A);color:#fff;border-radius:0 0 28px 28px;padding:calc(14px + env(safe-area-inset-top)) 18px 20px;margin:0 -16px 14px}
+.hr{display:flex;align-items:center;gap:12px}.ht{flex:1}.ht h1{margin:0;font:800 20px "Bricolage Grotesque","Noto Sans Myanmar",sans-serif}
+.circ{width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.16);color:#fff;font-size:16px;display:grid;place-items:center;flex:none}
+.nav2{display:flex;align-items:center;justify-content:space-between;margin-top:14px;background:rgba(255,255,255,.14);border-radius:18px;padding:4px}
+.nav2 button{width:44px;height:44px;border:0;border-radius:14px;background:transparent;color:#fff;font-size:15px}.nav2 button:disabled{opacity:.3}
+.nav2 div{text-align:center;font-weight:800;font-size:15px}.nav2 small{display:block;font-weight:600;opacity:.8;font-size:11.5px}
+.big{margin-top:14px;display:flex;align-items:flex-end;gap:10px}.big b{font:800 54px/1 "Bricolage Grotesque",sans-serif}.big span{font-size:15px;font-weight:700;opacity:.9;padding-bottom:6px}
+.pill{margin-left:auto;background:rgba(255,255,255,.2);border-radius:99px;padding:6px 12px;font-size:12.5px;font-weight:800;white-space:nowrap}
+.sub{margin-top:6px;font-size:13px;opacity:.88}
+.dv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.dv div{background:rgba(255,255,255,.14);border-radius:16px;padding:10px 6px;text-align:center}.dv i{display:block;font-size:16px;margin-bottom:3px}.dv b{display:block;font:800 19px "Bricolage Grotesque",sans-serif}.dv small{font-size:11px;opacity:.85}
+.chips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px}.chips::-webkit-scrollbar{display:none}
+.oc{flex:none;min-height:42px;padding:0 15px;border-radius:99px;border:1.5px solid var(--ln);background:#fff;color:var(--ink);font:800 13px "Noto Sans Myanmar";display:flex;align-items:center;gap:6px}.oc.on{background:var(--g);border-color:var(--g);color:#fff}
+.oc input{border:0;background:transparent;font:inherit;color:inherit;width:112px;padding:0;outline:0}
+.sh{display:flex;align-items:center;gap:8px;margin:20px 0 10px}.sh h2{margin:0;font-size:16px;font-weight:800;flex:1}.sh small{color:var(--sub);font-weight:700;font-size:12px}
+.card{background:#fff;border-radius:22px;box-shadow:var(--sh);padding:16px}
+.bars14{display:flex;align-items:flex-end;gap:5px;height:96px}.bars14 button{flex:1;border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;padding:0;gap:4px;min-width:0}
+.bars14 i{display:block;width:100%;border-radius:7px 7px 3px 3px;background:#CFE3D9;min-height:4px}.bars14 button.on i{background:linear-gradient(180deg,var(--g2),var(--g))}.bars14 span{font-size:10.5px;color:var(--sub);font-weight:700}.bars14 button.on span{color:var(--g);font-weight:800}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fc{background:#fff;border-radius:20px;box-shadow:var(--sh);padding:13px 14px}
+.fc .t{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--sub)}.fc .t i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:12px}
+.fc b{display:block;font:800 28px "Bricolage Grotesque",sans-serif;margin-top:6px}.fc em{font-style:normal;font-size:12px;font-weight:800}
+.up{color:var(--ok)}.dn{color:var(--dg)}.fl{color:var(--sub)}
+.kg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.kc{border-radius:20px;padding:14px;color:#fff;box-shadow:var(--sh)}.kc span{display:block;font-size:12px;font-weight:700;opacity:.92}.kc b{display:block;font:800 24px "Bricolage Grotesque",sans-serif;margin-top:3px}
+.rc{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln)}.rc:last-child{border:0}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:16px;flex:none}
+.rc b{display:block;font-size:13.5px}.rc small{color:var(--sub);font-size:11.5px;display:block;line-height:1.5}
+.rt{margin-left:auto;text-align:right;flex:none}.rt small{white-space:nowrap}
+.hits{display:inline-block;margin-top:3px;font-size:11px;font-weight:800;border-radius:99px;padding:3px 10px;background:var(--gs);color:var(--g)}
+.row{margin-bottom:13px}.row:last-child{margin-bottom:0}.rh{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:5px}.rh em{font-style:normal;color:var(--sub)}
+.bar{height:9px;border-radius:9px;background:#EEF2EF;overflow:hidden}.bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--g),var(--g2))}
+.empty{text-align:center;color:var(--sub);padding:18px;font-size:13px}
+.more{width:100%;min-height:46px;margin-top:6px;border:1.5px dashed #9bb8aa;background:#fff;border-radius:14px;font:800 13px "Noto Sans Myanmar";color:var(--g)}
+.two{display:grid;grid-template-columns:1fr;gap:0}
+.ex{border:0;background:var(--gs);color:var(--g);font:800 12px "Noto Sans Myanmar";border-radius:99px;padding:8px 13px}
+</style>
+<style>
+.ac{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--ln);cursor:pointer}.ac:last-child{border:0}
+.ph{width:46px;height:46px;border-radius:50%;object-fit:cover;background:var(--g);color:#fff;display:grid;place-items:center;font-weight:800;flex:none;overflow:hidden}
+.ac b{display:block;font-size:14px}.ac small{display:block;color:var(--sub);font-size:11.5px;line-height:1.5}
+.st2{margin-left:auto;text-align:right;flex:none}.chip{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:3px 10px;margin-top:3px}
+.c-in{background:#E3F1EB;color:var(--g)}.c-out{background:#EEF2EF;color:var(--sub)}.c-un{background:#FFF1DA;color:#B36A00}
+.sbox{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--ln);border-radius:14px;padding:0 12px;min-height:46px;margin-bottom:10px}.sbox input{flex:1;min-width:0;border:0;outline:0;font-size:14px;min-height:44px;background:none}
+.md{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center;z-index:99}.md.on{display:flex}.md>div{background:#fff;border-radius:24px 24px 0 0;width:100%;max-width:720px;max-height:85vh;overflow:auto;padding:20px}
+.kv{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed var(--ln);font-size:13.5px}.kv span{color:var(--sub);min-width:96px}.kv b{flex:1;word-break:break-word}
+.big2{width:84px;height:84px;font-size:32px;margin:0 auto 8px}
+.k3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.k3 div{background:rgba(255,255,255,.14);border-radius:16px;padding:10px 6px;text-align:center}.k3 b{display:block;font:800 22px "Bricolage Grotesque",sans-serif}.k3 small{font-size:11px;opacity:.88}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-icon">🍗</div><div><b>YNS Kitchen</b><small>Admin Panel</small></div></div>
+    <div class="nav-title">MAIN MENU</div>
+    <nav class="nav" id="sidebarNav"></nav>
+  </aside>
+  <main class="main"><div class="wrap">
+    <header class="hero">
+      <div class="hr">
+        <button class="circ mbtn" onclick="toggleSidebar()" aria-label="Menu" type="button"><i class="fa-solid fa-bars"></i></button>
+        <div class="ht"><h1>Login အကောင့်များ</h1></div>
+        <button class="circ" onclick="load()" aria-label="Refresh" type="button"><i class="fa-solid fa-rotate-right"></i></button>
+      </div>
+      <div class="k3"><div><b id="kT">—</b><small>စုစုပေါင်း အကောင့်</small></div><div><b id="kD">—</b><small>ယနေ့ ဝင်သူ</small></div><div><b id="kI">—</b><small>ဝင်ထားဆဲ</small></div></div>
+    </header>
+    <div class="sbox"><i class="fa-solid fa-magnifying-glass" style="color:var(--sub)"></i><input id="q" type="search" placeholder="နာမည်၊ ဖုန်း၊ Email ရှာမည်…" oninput="sq()"></div>
+    <div class="chips"><button class="oc on" data-f="all" type="button">အားလုံး</button><button class="oc" data-f="today" type="button">ယနေ့ ဝင်သူ</button><button class="oc" data-f="new" type="button">ယနေ့ အသစ်</button><button class="oc" data-f="online" type="button">ဝင်ထားဆဲ</button></div>
+    <div class="card"><div id="list"></div></div>
+  </div></main>
+</div>
+<div class="md" id="md" onclick="if(event.target===this)this.classList.remove('on')"><div id="mdb"></div></div>
+<script src="js/main.js"></script>
+<script>
+const $=id=>document.getElementById(id),fmt=n=>(+n||0).toLocaleString("en-US"),esc=t=>String(t==null?"":t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const COL=["#0D5C49","#F0A033","#3B7DDD","#8A5CD6","#D64545","#2BA7A0"];
+let F="all",A=[],tm=null;
+function tstr(s){if(!(Number(s)>0))return"—";const d=new Date((s+23400)*1000).toISOString();return d.slice(5,10)+" "+d.slice(11,16)}
+function ago(s){if(!(Number(s)>0))return"";const m=Math.floor((Date.now()/1000-s)/60);if(m<1)return"ယခုလေးတင်";if(m<60)return m+" မိနစ်က";if(m<1440)return Math.floor(m/60)+" နာရီက";return Math.floor(m/1440)+" ရက်က"}
+function av(a,c,cls){return a.photo?`<img class="ph ${cls||""}" src="${esc(a.photo)}" alt="" onerror="this.outerHTML='<div class=\\'ph ${cls||""}\\' style=\\'background:${c}\\'>${esc((a.name||"?").charAt(0).toUpperCase())}</div>'">`:`<div class="ph ${cls||""}" style="background:${c}">${esc((a.name||a.phone||"?").charAt(0).toUpperCase())}</div>`}
+function stat(a){return a.state==="in"?['ဝင်ထားဆဲ',"c-in"]:a.state==="out"?['ထွက်ပြီး',"c-out"]:['မသိ',"c-un"]}
+function sq(){clearTimeout(tm);tm=setTimeout(load,350)}
+async function j(u){const r=await apiFetch(u);return r&&r.json?await r.json():r}
+async function load(){
+  const d=await j("/api/admin/accounts?filter="+F+"&q="+encodeURIComponent($("q").value.trim()));
+  if(!d||!d.ok)return;
+  $("kT").textContent=fmt(d.counts.total);$("kD").textContent=fmt(d.counts.today);$("kI").textContent=fmt(d.counts.signedIn);
+  A=d.accounts;
+  $("list").innerHTML=A.length?A.map((a,i)=>{const s=stat(a);return `<div class="ac" onclick="show(${i})">${av(a,COL[i%6])}<div><b>${esc(a.name||"အမည်မဲ့")}</b><small>${a.phone?'<i class="fa-solid fa-phone"></i> '+esc(a.phone):'<i class="fa-brands fa-google"></i> Google အကောင့်'}</small><small>${a.google?"Google ":""}${a.telegram?"· Telegram ":""}· ဝင်ခဲ့ ${fmt(a.logins)} ကြိမ်</small></div><div class="st2"><small>${ago(a.loginAt)||esc(a.lastDay||"")}</small><span class="chip ${s[1]}">${s[0]}</span></div></div>`}).join(""):'<div class="empty" style="text-align:center;color:var(--sub);padding:20px">အကောင့် မရှိပါ</div>';
+}
+function show(i){const a=A[i],s=stat(a);
+  $("mdb").innerHTML=`${av(a,COL[i%6],"big2")}<h2 style="text-align:center;margin:0 0 2px;font-size:18px">${esc(a.name||"အမည်မဲ့")}</h2><div style="text-align:center;margin-bottom:10px"><span class="chip ${s[1]}">${s[0]}</span></div>
+  <div class="kv"><span>ဖုန်းနံပါတ်</span><b>${a.phone?`<a href="tel:${esc(a.phone)}" style="color:inherit">${esc(a.phone)}</a>`:"မရှိ (Google သာ)"}</b></div>
+  <div class="kv"><span>Email</span><b>${esc(a.email||"—")}</b></div>
+  <div class="kv"><span>လိပ်စာ</span><b>${esc(a.address||"—")}</b></div>
+  <div class="kv"><span>ဝင်ရောက်ပုံ</span><b>${[a.phone&&"ဖုန်း (Telegram OTP)",a.google&&"Google"].filter(Boolean).join(" + ")||"—"}</b></div>
+  <div class="kv"><span>ပထမဆုံးဝင်ချိန်</span><b>${esc(a.firstDay||"—")}</b></div>
+  <div class="kv"><span>နောက်ဆုံး ဝင်ချိန်</span><b>${tstr(a.loginAt)}</b></div>
+  <div class="kv"><span>နောက်ဆုံး ထွက်ချိန်</span><b>${tstr(a.logoutAt)}</b></div>
+  <div class="kv"><span>ဝင်ခဲ့သည့် အကြိမ်</span><b>${fmt(a.logins)}</b></div>
+  <button class="more" type="button" style="margin-top:14px" onclick="$('md').classList.remove('on')">ပိတ်မည်</button>`;
+  $("md").classList.add("on")}
+document.querySelector(".chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;F=b.dataset.f;[...document.querySelector(".chips").children].forEach(x=>x.classList.toggle("on",x===b));load()};
+window.addEventListener("load",()=>{if(typeof renderAdminLayout==="function")renderAdminLayout("accounts");load();setInterval(()=>{if(!document.hidden)load()},60000)});
+</script>
+</body></html>
